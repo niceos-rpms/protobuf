@@ -1,0 +1,127 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:google:protobuf:*:*:*:*:*:*:*:*",
+      "reason": "github google/protobuf"
+    },
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:protocolbuffers:protobuf:*:*:*:*:*:*:*:*",
+      "reason": "github protocolbuffers/protobuf"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:protobuf:protobuf:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "abseil-cpp-devel",
+      "cmake",
+      "gcc",
+      "gcc-c++",
+      "make",
+      "python3-build",
+      "python3-devel",
+      "python3-packaging",
+      "python3-pip",
+      "python3-setuptools",
+      "python3-wheel"
+    ],
+    "Provides": [
+      "protobuf-compiler = 31.1-1",
+      "protobuf-lite = 31.1-1",
+      "protobuf-lite-devel = 31.1-1",
+      "protobuf-python3 = 31.1-1"
+    ],
+    "Requires": [
+      "abseil-cpp-devel",
+      "protobuf(x86-64) = 31.1-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/protobuf@31.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "192966059ba3286d509445f3bddcdb40417c565969aa465f6b2c33f0963a794a",
+  "metadata_format": 2,
+  "package_dir": "protobuf",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/protobuf.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "protobuf-31.1.tar.gz",
+        "gost12": "cc4dd00573654842e883b7ffe15134322908320d6594a30ba2aed9f6bd852712",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "protobuf-31.1.tar.gz",
+        "remote_url": "https://github.com/protocolbuffers/protobuf/releases/download/v31.1/protobuf-31.1.tar.gz",
+        "sha256": "12bfd76d27b9ac3d65c00966901609e020481b9474ef75c7ff4601ac06fa0b82",
+        "size": 9583956,
+        "token": "https://github.com/protocolbuffers/protobuf/releases/download/v31.1/protobuf-31.1.tar.gz",
+        "wanted": "protobuf-31.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "31.1-1",
+    "gost12": "0eb80a115dd52304b3dc7f08f7b413fa51e4a6d2fdeafe4854ce5646eb6fe65b",
+    "license": "BSD-3-Clause AND MIT",
+    "name_tag": "protobuf",
+    "preprocessed_sha256": "a8ad20a25d163dde920fb33ef6806ea15a2cdea58e6dde04eed893fec7185db8",
+    "release": "1",
+    "sha256": "d6a21e74f3dfed816935322b02df493631c1ebda61341d16ecff804f1d84eba0",
+    "summary": "Protocol Buffers - language-neutral data serialization mechanism",
+    "url": "https://github.com/google/protobuf",
+    "version": "31.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "google/protobuf",
+      "protocolbuffers/protobuf"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

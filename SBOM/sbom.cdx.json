@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/protobuf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND MIT"
+          }
+        }
+      ],
+      "name": "protobuf",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "protobuf"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "31.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d6a21e74f3dfed816935322b02df493631c1ebda61341d16ecff804f1d84eba0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "192966059ba3286d509445f3bddcdb40417c565969aa465f6b2c33f0963a794a"
+        }
+      ],
+      "purl": "pkg:rpm/protobuf@31.1-1",
+      "type": "library",
+      "version": "31.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "12bfd76d27b9ac3d65c00966901609e020481b9474ef75c7ff4601ac06fa0b82"
+        }
+      ],
+      "name": "protobuf-31.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/protocolbuffers/protobuf/releases/download/v31.1/protobuf-31.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "protobuf-31.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/protobuf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND MIT"
+          }
+        }
+      ],
+      "name": "protobuf",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "protobuf"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "31.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d6a21e74f3dfed816935322b02df493631c1ebda61341d16ecff804f1d84eba0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "192966059ba3286d509445f3bddcdb40417c565969aa465f6b2c33f0963a794a"
+        }
+      ],
+      "purl": "pkg:rpm/protobuf@31.1-1",
+      "type": "library",
+      "version": "31.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
