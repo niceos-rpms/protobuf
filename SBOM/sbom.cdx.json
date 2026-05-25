@@ -27,11 +27,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "d6a21e74f3dfed816935322b02df493631c1ebda61341d16ecff804f1d84eba0"
+          "value": "b4c8d5b56fb03ff5f869c20c42ef55855159841f430c07659f1f6e31a744406d"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "192966059ba3286d509445f3bddcdb40417c565969aa465f6b2c33f0963a794a"
+          "value": "702de9f5c2349c2b7c08ceb23c706713e0dff6ba0bff949bf3500ca1d6f2a5f9"
         }
       ],
       "purl": "pkg:rpm/protobuf@31.1-1",
@@ -94,11 +94,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "d6a21e74f3dfed816935322b02df493631c1ebda61341d16ecff804f1d84eba0"
+          "value": "b4c8d5b56fb03ff5f869c20c42ef55855159841f430c07659f1f6e31a744406d"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "192966059ba3286d509445f3bddcdb40417c565969aa465f6b2c33f0963a794a"
+          "value": "702de9f5c2349c2b7c08ceb23c706713e0dff6ba0bff949bf3500ca1d6f2a5f9"
         }
       ],
       "purl": "pkg:rpm/protobuf@31.1-1",

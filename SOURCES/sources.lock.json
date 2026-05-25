@@ -35,8 +35,8 @@
   },
   "spec": {
     "file": "protobuf.spec",
-    "gost12": "0eb80a115dd52304b3dc7f08f7b413fa51e4a6d2fdeafe4854ce5646eb6fe65b",
-    "preprocessed_sha256": "a8ad20a25d163dde920fb33ef6806ea15a2cdea58e6dde04eed893fec7185db8",
-    "sha256": "d6a21e74f3dfed816935322b02df493631c1ebda61341d16ecff804f1d84eba0"
+    "gost12": "ca29150d694e98845b2888e2404e03d6f3de628d9f73f93343770842f76cab66",
+    "preprocessed_sha256": "75d281f5121a18c03d7be0217a5898ea15531969b8f24026ace5ae895dcc2e81",
+    "sha256": "b4c8d5b56fb03ff5f869c20c42ef55855159841f430c07659f1f6e31a744406d"
   }
 }
