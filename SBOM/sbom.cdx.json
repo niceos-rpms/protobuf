@@ -23,20 +23,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "31.1-1"
+          "value": "31.1-2"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "b4c8d5b56fb03ff5f869c20c42ef55855159841f430c07659f1f6e31a744406d"
+          "value": "a4828e45018c83d4501ca1adf2795a8495e5f0d397ff861fe39b088f38d08bbd"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "702de9f5c2349c2b7c08ceb23c706713e0dff6ba0bff949bf3500ca1d6f2a5f9"
+          "value": "b9814e7c34e8da9c27e144bdbfd1fc819801dd342393c069d3330acd73e710da"
         }
       ],
-      "purl": "pkg:rpm/protobuf@31.1-1",
+      "purl": "pkg:rpm/protobuf@31.1-2",
       "type": "library",
-      "version": "31.1-1"
+      "version": "31.1-2"
     },
     {
       "hashes": [
@@ -65,6 +65,34 @@
         }
       ],
       "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a57079123f0c6eaec9689ee771bfd48ce46575b55488dad8e0cb240428584875"
+        }
+      ],
+      "name": "c4eda3e58680528147a4cc7e2b3c9044f795c9c9.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/protocolbuffers/protobuf/commit/c4eda3e58680528147a4cc7e2b3c9044f795c9c9.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "c4eda3e58680528147a4cc7e2b3c9044f795c9c9.patch"
+        }
+      ],
+      "type": "file"
     }
   ],
   "metadata": {
@@ -90,20 +118,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "31.1-1"
+          "value": "31.1-2"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "b4c8d5b56fb03ff5f869c20c42ef55855159841f430c07659f1f6e31a744406d"
+          "value": "a4828e45018c83d4501ca1adf2795a8495e5f0d397ff861fe39b088f38d08bbd"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "702de9f5c2349c2b7c08ceb23c706713e0dff6ba0bff949bf3500ca1d6f2a5f9"
+          "value": "b9814e7c34e8da9c27e144bdbfd1fc819801dd342393c069d3330acd73e710da"
         }
       ],
-      "purl": "pkg:rpm/protobuf@31.1-1",
+      "purl": "pkg:rpm/protobuf@31.1-2",
       "type": "library",
-      "version": "31.1-1"
+      "version": "31.1-2"
     },
     "tools": [
       {

@@ -1,6 +1,9 @@
 {
   "actions": [
     "source_added:protobuf-31.1.tar.gz",
+    "source_added:c4eda3e58680528147a4cc7e2b3c9044f795c9c9.patch",
+    "sources_sha256_written",
+    "sources_gost_written",
     "lock_written",
     "metadata_written"
   ],
@@ -14,8 +17,8 @@
       },
       "evr": {
         "changed": false,
-        "new": "31.1-1",
-        "old": "31.1-1"
+        "new": "31.1-2",
+        "old": "31.1-2"
       },
       "name": {
         "changed": false,
@@ -23,8 +26,8 @@
         "old": "protobuf"
       },
       "release": {
-        "changed": false,
-        "new": "1",
+        "changed": true,
+        "new": "2",
         "old": "1"
       },
       "version": {
@@ -34,10 +37,12 @@
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "c4eda3e58680528147a4cc7e2b3c9044f795c9c9.patch"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
-      "new_total": 1,
+      "new_total": 2,
       "old_total": 1,
       "removed": [],
       "unchanged": [
@@ -47,10 +52,10 @@
     "spec": {
       "changed_vs_dst": false,
       "changed_vs_lock": true,
-      "dst_sha256": "b4c8d5b56fb03ff5f869c20c42ef55855159841f430c07659f1f6e31a744406d",
+      "dst_sha256": "a4828e45018c83d4501ca1adf2795a8495e5f0d397ff861fe39b088f38d08bbd",
       "exists_in_core": true,
-      "new_sha256": "b4c8d5b56fb03ff5f869c20c42ef55855159841f430c07659f1f6e31a744406d",
-      "old_lock_sha256": "d6a21e74f3dfed816935322b02df493631c1ebda61341d16ecff804f1d84eba0"
+      "new_sha256": "a4828e45018c83d4501ca1adf2795a8495e5f0d397ff861fe39b088f38d08bbd",
+      "old_lock_sha256": "b4c8d5b56fb03ff5f869c20c42ef55855159841f430c07659f1f6e31a744406d"
     },
     "spec_file": "protobuf.spec",
     "status": "existing"
@@ -63,5 +68,5 @@
   },
   "mode": "update",
   "package": "protobuf",
-  "run_id": "20260525T200156Z"
+  "run_id": "20260525T203910Z"
 }

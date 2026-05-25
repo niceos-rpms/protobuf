@@ -22,6 +22,7 @@
       "cmake",
       "gcc",
       "gcc-c++",
+      "libstdc++-devel",
       "make",
       "python3-build",
       "python3-devel",
@@ -31,14 +32,14 @@
       "python3-wheel"
     ],
     "Provides": [
-      "protobuf-compiler = 31.1-1",
-      "protobuf-lite = 31.1-1",
-      "protobuf-lite-devel = 31.1-1",
-      "protobuf-python3 = 31.1-1"
+      "protobuf-compiler = 31.1-2",
+      "protobuf-lite = 31.1-2",
+      "protobuf-lite-devel = 31.1-2",
+      "protobuf-python3 = 31.1-2"
     ],
     "Requires": [
       "abseil-cpp-devel",
-      "protobuf(x86-64) = 31.1-1"
+      "protobuf(x86-64) = 31.1-2"
     ]
   },
   "generator": {
@@ -47,7 +48,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/protobuf@31.1-1"
+    "purl_rpm": "pkg:rpm/protobuf@31.1-2"
   },
   "language_ecosystems": {
     "pypi": {
@@ -58,12 +59,12 @@
   },
   "last_diff_summary": {
     "has_changes": true,
-    "sources_added": 0,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
     "sources_removed": 0,
     "spec_changed": true
   },
-  "lock_sha256": "702de9f5c2349c2b7c08ceb23c706713e0dff6ba0bff949bf3500ca1d6f2a5f9",
+  "lock_sha256": "b9814e7c34e8da9c27e144bdbfd1fc819801dd342393c069d3330acd73e710da",
   "metadata_format": 2,
   "package_dir": "protobuf",
   "package_dir_policy": "spec-basename",
@@ -95,21 +96,33 @@
         "size": 9583956,
         "token": "https://github.com/protocolbuffers/protobuf/releases/download/v31.1/protobuf-31.1.tar.gz",
         "wanted": "protobuf-31.1.tar.gz"
+      },
+      {
+        "dst_name": "c4eda3e58680528147a4cc7e2b3c9044f795c9c9.patch",
+        "gost12": "48ca706ee012576b813f6c6a7d2debbce93b76a28ec46429a542655cef67e50e",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "c4eda3e58680528147a4cc7e2b3c9044f795c9c9.patch",
+        "remote_url": "https://github.com/protocolbuffers/protobuf/commit/c4eda3e58680528147a4cc7e2b3c9044f795c9c9.patch",
+        "sha256": "a57079123f0c6eaec9689ee771bfd48ce46575b55488dad8e0cb240428584875",
+        "size": 7063,
+        "token": "https://github.com/protocolbuffers/protobuf/commit/c4eda3e58680528147a4cc7e2b3c9044f795c9c9.patch",
+        "wanted": "c4eda3e58680528147a4cc7e2b3c9044f795c9c9.patch"
       }
     ],
-    "patches_total": 0,
+    "patches_total": 1,
     "sources_total": 1,
-    "total": 1
+    "total": 2
   },
   "spec": {
     "epoch": null,
-    "evr": "31.1-1",
-    "gost12": "ca29150d694e98845b2888e2404e03d6f3de628d9f73f93343770842f76cab66",
+    "evr": "31.1-2",
+    "gost12": "0c745a810debb2a96a3485eac37aac3afa1cbcb4278fd8d81afe366b3d1460dd",
     "license": "BSD-3-Clause AND MIT",
     "name_tag": "protobuf",
-    "preprocessed_sha256": "75d281f5121a18c03d7be0217a5898ea15531969b8f24026ace5ae895dcc2e81",
-    "release": "1",
-    "sha256": "b4c8d5b56fb03ff5f869c20c42ef55855159841f430c07659f1f6e31a744406d",
+    "preprocessed_sha256": "a3c4b3d21ccfeea4ae491453e6b964cc1cafd24c3752d836afdaf0f47ac4f04c",
+    "release": "2",
+    "sha256": "a4828e45018c83d4501ca1adf2795a8495e5f0d397ff861fe39b088f38d08bbd",
     "summary": "Protocol Buffers - language-neutral data serialization mechanism",
     "url": "https://github.com/google/protobuf",
     "version": "31.1"
