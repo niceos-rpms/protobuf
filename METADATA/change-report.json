@@ -1,5 +1,9 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:protobuf-31.1.tar.gz",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "protobuf",
     "package_fields": {
@@ -42,10 +46,10 @@
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "d6a21e74f3dfed816935322b02df493631c1ebda61341d16ecff804f1d84eba0",
+      "changed_vs_lock": true,
+      "dst_sha256": "b4c8d5b56fb03ff5f869c20c42ef55855159841f430c07659f1f6e31a744406d",
       "exists_in_core": true,
-      "new_sha256": "d6a21e74f3dfed816935322b02df493631c1ebda61341d16ecff804f1d84eba0",
+      "new_sha256": "b4c8d5b56fb03ff5f869c20c42ef55855159841f430c07659f1f6e31a744406d",
       "old_lock_sha256": "d6a21e74f3dfed816935322b02df493631c1ebda61341d16ecff804f1d84eba0"
     },
     "spec_file": "protobuf.spec",
@@ -59,5 +63,5 @@
   },
   "mode": "update",
   "package": "protobuf",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260525T200156Z"
 }
