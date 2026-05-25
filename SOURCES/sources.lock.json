@@ -23,7 +23,7 @@
     "dir": "protobuf",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "31.1-1",
+    "evr": "31.1-2",
     "name": "protobuf",
     "release": "1",
     "version": "31.1"

@@ -16,12 +16,16 @@
 
 Name:           protobuf
 Version:        31.1
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Protocol Buffers - language-neutral data serialization mechanism
 Summary(ru):    Протокол буферов — языконезависимый механизм сериализации данных
 License:        BSD-3-Clause AND MIT
 URL:            https://github.com/google/protobuf
 Source0:        https://github.com/protocolbuffers/protobuf/releases/download/v%{version}/%{name}-%{version}.tar.gz
+# CVE-2026-0994:
+# Python json_format.ParseDict() recursion depth bypass via nested google.protobuf.Any.
+# Backported from upstream protobuf v33.5 / Python 6.33.5.
+Patch0:         https://github.com/protocolbuffers/protobuf/commit/c4eda3e58680528147a4cc7e2b3c9044f795c9c9.patch
 
 Packager:       NICE SOFT GROUP LLC (ООО "НАЙС СОФТ ГРУПП") 5024245440 <niceos@ncsgp.ru>
 Vendor:         NiceSOFT
@@ -34,6 +38,7 @@ BuildRequires:  cmake
 BuildRequires:  gcc
 BuildRequires:  gcc-c++
 BuildRequires:  make
+BuildRequires:  libstdc++-devel
 
 %if %{with python}
 BuildRequires:  python3-build
@@ -98,7 +103,7 @@ This package contains Python bindings for Google Protocol Buffers.
 %endif
 
 %prep
-%autosetup -S git -n %{name}-%{version}
+%autosetup -S git -n %{name}-%{version} -p1
 
 # RU: Удаляем медленные Java-тесты (Java не собираем, но держим чистоту дерева).
 # EN: Remove slow Java tests (Java is not built, keep the tree clean).
@@ -234,5 +239,7 @@ ctest --output-on-failure --test-dir %{_vpath_builddir}
 %endif
 
 %changelog
+* Sun May 24 2026 Stanislav Belikov <niceos@ncsgp.ru> - 31.1-2
+- CVE-2026-0994
 * Sun Jan 11 2026 NiceOS Team <niceos@ncsgp.ru> - 31.1-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
